@@ -1,5 +1,10 @@
 # devio-litellm-deepeval
 
+## 元記事
+
+- https://dev.classmethod.jp/articles/python-litellm-deepeval/
+- https://dev.classmethod.jp/articles/litellm-deepeval-jev/
+
 ## このリポジトリについて
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
